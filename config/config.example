@@ -1,0 +1,5 @@
+# Configuración ejemplo del sistema
+
+DATABASE_HOST=localhost
+DATABASE_NAME=farmacia_db
+ENVIRONMENT=development
