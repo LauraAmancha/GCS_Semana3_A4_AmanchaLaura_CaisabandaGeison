@@ -15,3 +15,5 @@ if __name__ == "__main__":
     print("Inventario disponible:")
     for producto in inventario:
         print(producto)
+        # Versión 1.0 del sistema
+# Módulo inicial de inventario configurado para control de versiones
