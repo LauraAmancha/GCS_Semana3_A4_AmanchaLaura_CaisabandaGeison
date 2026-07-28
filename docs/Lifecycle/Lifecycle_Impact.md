@@ -21,3 +21,9 @@ Implementación de autenticación de dos factores (2FA) para usuarios administra
 ## Conclusión
 
 El control de cambios mediante Gestión de Configuración de Software permite identificar los elementos afectados, registrar las modificaciones y mantener la trazabilidad durante todo el ciclo de desarrollo.
+
+## Control de versión
+
+Versión: 1.0
+
+Documento utilizado para analizar el impacto de cambios durante el ciclo de desarrollo del software.
