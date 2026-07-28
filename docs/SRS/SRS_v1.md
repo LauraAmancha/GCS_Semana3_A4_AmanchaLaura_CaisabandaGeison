@@ -23,3 +23,7 @@ Sistema Web para la Gestión de Inventario de una Farmacia
 
 Versión: 1.0  
 Estado: Aprobado para línea base inicial.
+
+## Nuevo Requisito
+
+**RF-007:** El sistema permitirá generar reportes del inventario.
