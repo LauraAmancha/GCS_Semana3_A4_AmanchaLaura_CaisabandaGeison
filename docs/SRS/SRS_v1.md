@@ -19,3 +19,7 @@ Sistema Web para la Gestión de Inventario de una Farmacia
 **RNF-001:** El tiempo de respuesta del sistema será menor o igual a 2 segundos.
 
 **RNF-002:** El acceso al sistema se realizará mediante autenticación de usuarios.
+## Control de versión
+
+Versión: 1.0  
+Estado: Aprobado para línea base inicial.
