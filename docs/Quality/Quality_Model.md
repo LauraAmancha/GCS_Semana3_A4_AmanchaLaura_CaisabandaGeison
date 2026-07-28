@@ -24,3 +24,8 @@ El sistema debe responder las consultas de inventario en un tiempo menor o igual
 ### Métrica 2
 
 Las credenciales de los usuarios deberán almacenarse utilizando **cifrado**, evitando el almacenamiento de contraseñas en texto plano.
+## Control de versión
+
+Versión: 1.0
+
+Modelo basado en ISO/IEC 25010 para evaluar la calidad del sistema de inventario.
